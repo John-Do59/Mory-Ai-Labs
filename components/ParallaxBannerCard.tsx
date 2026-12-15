@@ -18,7 +18,7 @@ export default function ParallaxBannerCard({
   src,
   alt,
   className = "",
-  aspectRatioPadding = "57.14%",
+  aspectRatioPadding = "56.25%",
   badgeTopLeft,
   overlayBottom,
   priority = false,
