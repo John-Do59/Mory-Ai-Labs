@@ -86,10 +86,10 @@ export default function AboutPage() {
           </p>
         </div>
 
-        {/* SECTION 3 : GRANDE CARTE HORIZONTALE AVEC L'IMAGE Mory-AI-Labs15 (1344×768) */}
+        {/* SECTION 3 : GRANDE CARTE HORIZONTALE ARCHITECTURE & MODÈLES IA */}
         <ParallaxBannerCard
-          src="/images/Mory-AI-Labs15.webp"
-          alt="Mory AI Labs — Applications IA &amp; Modèles"
+          src="/images/banner-architecture.webp"
+          alt="Mory AI Labs — Architecture & Modèles IA"
           className="mb-24"
           overlayBottom={
             <div className="flex flex-wrap items-end justify-between gap-4">
@@ -128,7 +128,7 @@ export default function AboutPage() {
               <p className="text-[var(--text-secondary)] text-base md:text-lg leading-relaxed mb-6 font-sans transition-colors duration-500">
                 Avant de concevoir des systèmes d'IA, j'ai passé des années sur le terrain — en logistique, en industrie et dans le paysage. Cette réalité opérationnelle, je la connais par cœur : les heures perdues sur des tâches manuelles, les devis chronophages et le manque d'outils adaptés. J'ai très vite compris que l'IA était le tournant technologique majeur à ne pas manquer pour transformer ces métiers. Devenu AI Engineer, je construis aujourd'hui des applications et des agents pensés pour le monde réel : simples à prendre en main, connectés à vos données et immédiatement rentables.
               </p>
-              <div className="flex flex-wrap gap-4 text-xs font-mono text-white">
+              <div className="flex flex-wrap gap-4 text-xs font-mono text-white mb-6">
                 <span className="px-3.5 py-1.5 rounded-full neomorph-pill">
                   Applications IA Full-Stack (Web &amp; Cloud)
                 </span>
@@ -139,19 +139,41 @@ export default function AboutPage() {
                   Agents Autonomes &amp; Automatisation
                 </span>
               </div>
+              <div className="flex flex-wrap items-center gap-4">
+                <a
+                  href="https://github.com/John-Do59"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 px-4 py-2 rounded-full neomorph-pill text-xs font-integral uppercase tracking-wider text-white hover:text-[var(--accent-primary)] hover:border-[var(--accent-primary)] transition-colors"
+                >
+                  <svg className="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z" />
+                  </svg>
+                  <span>GitHub · @John-Do59</span>
+                </a>
+                <a
+                  href="https://www.linkedin.com/in/amaury-dev-data-ia/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 px-4 py-2 rounded-full neomorph-pill text-xs font-integral uppercase tracking-wider text-[var(--text-secondary)] hover:text-white hover:border-[var(--accent-primary)] transition-colors"
+                >
+                  <span>LinkedIn</span>
+                  <ArrowRight className="w-3.5 h-3.5" />
+                </a>
+              </div>
             </div>
 
             <div className="lg:col-span-4 flex flex-col items-center lg:items-end justify-center">
-              <div className="relative w-48 h-48 sm:w-56 sm:h-56 rounded-full overflow-hidden shadow-[0_0_50px_var(--accent-glow),0_0_80px_var(--accent-secondary)] ring-2 ring-[var(--accent-primary)]/60 hover:ring-[var(--accent-primary)] transition-all duration-500 group-hover:scale-105">
+              <div className="relative w-52 h-52 sm:w-64 sm:h-64 rounded-full overflow-hidden bg-[#0A0A0A] shadow-[0_0_50px_var(--accent-glow),0_0_80px_var(--accent-secondary)] ring-2 ring-[var(--accent-primary)]/60 hover:ring-[var(--accent-primary)] transition-all duration-500 group-hover:scale-105">
                 <Image
-                  src="/images/Mory-AI-Labs12.webp"
-                  alt="Mory AI Labs"
+                  src="/images/amaury-rammanat.webp"
+                  alt="Amaury Rammanat — Fondateur & AI Engineer"
                   fill
-                  sizes="224px"
-                  className="object-cover object-center select-none transition-transform duration-700 ease-out hover:scale-110"
+                  sizes="256px"
+                  className="object-cover object-[50%_20%] select-none transition-transform duration-700 ease-out hover:scale-105"
                 />
                 {/* Overlay subtil */}
-                <div className="absolute inset-0 rounded-full bg-gradient-to-t from-[var(--bg-primary)]/40 via-transparent to-transparent pointer-events-none" />
+                <div className="absolute inset-0 rounded-full bg-gradient-to-t from-[var(--bg-primary)]/35 via-transparent to-transparent pointer-events-none" />
               </div>
             </div>
           </div>

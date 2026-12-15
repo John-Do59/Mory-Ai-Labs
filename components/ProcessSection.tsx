@@ -31,10 +31,10 @@ export default function ProcessSection() {
   return (
     <section className="py-28 px-6 bg-[var(--bg-primary)] border-t border-[var(--card-border)] relative overflow-hidden transition-colors duration-500">
       <div className="max-w-screen-2xl mx-auto">
-        {/* CARTE HORIZONTALE Mory-AI-Labs16 AVEC PARALLAX & NÉOMORPHISME AU CENTRE */}
+        {/* CARTE HORIZONTALE ROADMAP AVEC PARALLAX & NÉOMORPHISME AU CENTRE */}
         <ParallaxBannerCard
-          src="/images/Mory-AI-Labs16.webp"
-          alt="Mory AI Labs Roadmap d'Exécution"
+          src="/images/banner-process.webp"
+          alt="Mory AI Labs — De l'Idée au Produit Déployé"
           className="mb-16"
         />
 

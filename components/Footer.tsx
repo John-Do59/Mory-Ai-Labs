@@ -27,6 +27,14 @@ export default function Footer() {
             Contact
           </Link>
           <a
+            href="https://github.com/John-Do59"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hover:text-[var(--accent-primary)] transition-colors"
+          >
+            GitHub
+          </a>
+          <a
             href="https://www.linkedin.com/in/amaury-dev-data-ia/"
             target="_blank"
             rel="noopener noreferrer"

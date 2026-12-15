@@ -90,10 +90,10 @@ export default function ServicesPage() {
       <div className="absolute top-3/4 -left-32 w-[320px] sm:w-[600px] h-[320px] sm:h-[600px] bg-[var(--accent-secondary)]/15 rounded-full blur-[120px] sm:blur-[180px] pointer-events-none -z-10 transition-all duration-700" />
 
       <div className="max-w-screen-2xl mx-auto">
-        {/* CARTE HORIZONTALE Mory-AI-Labs14 AVEC PARALLAX & NEOMORPHISME */}
+        {/* CARTE HORIZONTALE SERVICES AVEC PARALLAX & NEOMORPHISME */}
         <ParallaxBannerCard
-          src="/images/Mory-AI-Labs14.webp"
-          alt="Mory AI Labs — Services &amp; Applications IA"
+          src="/images/banner-services.webp"
+          alt="Mory AI Labs — Services & Applications IA"
           className="mb-10"
           priority
         />
